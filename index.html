@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travelia L.L.C - Dream. Explore. Discover.</title>
+  <meta name="description" content="Travelia L.L.C - bileta avioni, city breaks, hotele dhe paketa turistike." />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body data-page="home">
+  <div id="site-header"></div>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Premium Travel Agency</span>
+        <h1>Dream. <span>Explore.</span> Discover.</h1>
+        <p>Bileta avioni, hotele, city breaks dhe paketa turistike me rezervim të shpejtë dhe komunikim direkt.</p>
+
+        <div class="hero-actions">
+          <a href="offers.html" class="btn btn-gold">Shiko Ofertat</a>
+          <a href="https://wa.me/38348722112?text=Pershendetje%20Travelia,%20dua%20nje%20oferte." class="btn btn-dark" target="_blank">Rezervo në WhatsApp</a>
+        </div>
+
+        <div class="hero-stats">
+          <div><strong>24/7</strong><span>Support</span></div>
+          <div><strong>Fast</strong><span>Rezervim</span></div>
+          <div><strong>Top</strong><span>Destinacione</span></div>
+        </div>
+      </div>
+
+      <div class="search-card">
+        <h2>Kërko Destinacionin</h2>
+        <p>Gjej ofertën e duhur për ty.</p>
+
+        <label for="destinationFilter">Zgjidh qytetin</label>
+        <select id="destinationFilter" class="control">
+          <option value="all">— Të gjitha —</option>
+          <option value="Antalya">Antalya</option>
+          <option value="Dubai">Dubai</option>
+          <option value="Paris">Paris</option>
+          <option value="Rome">Rome</option>
+          <option value="Istanbul">Istanbul</option>
+          <option value="Santorini">Santorini</option>
+          <option value="Vienna">Vienna</option>
+        </select>
+
+        <button id="searchBtn" class="btn btn-dark full">Kërko Oferta</button>
+
+        <div class="quick-tags">
+          <button class="tag" data-destination="Antalya">Antalya</button>
+          <button class="tag" data-destination="Dubai">Dubai</button>
+          <button class="tag" data-destination="Paris">Paris</button>
+          <button class="tag" data-destination="Rome">Rome</button>
+          <button class="tag" data-destination="Istanbul">Istanbul</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Ofertat Kryesore</h2>
+          <p>Të dhënat merren live nga databaza.</p>
+        </div>
+        <a href="offers.html" class="link-more">Shiko të gjitha →</a>
+      </div>
+      <div id="offersGrid" class="offers-grid"></div>
+      <div id="offersEmpty" class="empty-state hidden">Nuk ka oferta për momentin.</div>
+    </div>
+  </section>
+
+  <section class="section light">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Pse Travelia</h2>
+          <p>Brend modern, ofertë e shpejtë dhe komunikim direkt.</p>
+        </div>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="feature-icon">✈️</div>
+          <h3>Oferta të zgjedhura</h3>
+          <p>Destinacione të kuruara për shitje reale.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3>Rezervim i shpejtë</h3>
+          <p>Klienti kalon direkt në WhatsApp.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🛡️</div>
+          <h3>Besim</h3>
+          <p>Website profesional me kontakt dhe hartë reale.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🌍</div>
+          <h3>Live updates</h3>
+          <p>Ofertat përditësohen live nga admin paneli.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+
+  <a class="float-wa" href="https://wa.me/38348722112?text=Pershendetje%20Travelia,%20dua%20nje%20oferte." target="_blank">💬</a>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>

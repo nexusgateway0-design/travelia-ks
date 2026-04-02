@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ofertat - Travelia</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body data-page="offers">
+  <div id="site-header"></div>
+
+  <section class="page-hero small">
+    <div class="container">
+      <h1>Ofertat</h1>
+      <p>Shiko ofertat live nga Travelia.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="toolbar">
+        <select id="offersPageFilter" class="control narrow">
+          <option value="all">Të gjitha destinacionet</option>
+          <option value="Antalya">Antalya</option>
+          <option value="Dubai">Dubai</option>
+          <option value="Paris">Paris</option>
+          <option value="Rome">Rome</option>
+          <option value="Istanbul">Istanbul</option>
+          <option value="Santorini">Santorini</option>
+          <option value="Vienna">Vienna</option>
+        </select>
+      </div>
+
+      <div id="offersPageGrid" class="offers-grid"></div>
+      <div id="offersPageEmpty" class="empty-state hidden">Nuk u gjet asnjë ofertë.</div>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>

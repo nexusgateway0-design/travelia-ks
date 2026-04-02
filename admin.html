@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin - Travelia</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body data-page="admin">
+  <div id="site-header"></div>
+
+  <section class="page-hero small admin-hero">
+    <div class="container">
+      <h1>Admin Panel</h1>
+      <p>Kyçu, shto, ndrysho dhe fshi oferta live.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container admin-layout">
+      <div class="admin-card">
+        <h2>Login</h2>
+        <form id="loginForm" class="stack">
+          <input class="control" type="email" id="loginEmail" placeholder="Email" required />
+          <input class="control" type="password" id="loginPassword" placeholder="Password" required />
+          <button class="btn btn-dark" type="submit">Kyçu</button>
+        </form>
+
+        <div class="admin-actions">
+          <button id="logoutBtn" class="btn btn-outline hidden" type="button">Dil</button>
+        </div>
+
+        <p id="loginMessage" class="form-message"></p>
+      </div>
+
+      <div class="admin-card">
+        <h2>Menaxho Oferta</h2>
+
+        <form id="offerForm" class="stack hidden">
+          <input type="hidden" id="offerId" />
+          <input class="control" id="offerTitle" type="text" placeholder="Titulli" required />
+          <input class="control" id="offerDestination" type="text" placeholder="Destinacioni" required />
+          <input class="control" id="offerPrice" type="text" placeholder="Çmimi p.sh. nga 299€" required />
+          <input class="control" id="offerImage" type="url" placeholder="Image URL" required />
+          <textarea class="control textarea" id="offerDescription" placeholder="Përshkrimi" required></textarea>
+
+          <div class="admin-form-actions">
+            <button class="btn btn-gold" type="submit" id="saveOfferBtn">Ruaj Ofertën</button>
+            <button class="btn btn-outline" type="button" id="resetOfferBtn">Reset</button>
+          </div>
+        </form>
+
+        <p id="offerMessage" class="form-message"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section light">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Ofertat Ekzistuese</h2>
+          <p>Ndrysho ose fshi ofertat ekzistuese.</p>
+        </div>
+      </div>
+      <div id="adminOffersList" class="admin-offers-list"></div>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script type="module" src="assets/admin.js"></script>
+</body>
+</html>
